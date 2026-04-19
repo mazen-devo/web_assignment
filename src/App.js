@@ -1,25 +1,12 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import LiveCharCounter from './LiveCharCounter';
+import TodoApp from './TodoApp';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+const App = () => {
+    //If you want to test the TodoApp component, uncomment the line below and comment out the LiveCharCounter import and usage
+    // return <TodoApp />;
+    return <LiveCharCounter />;
+    
 }
 
 export default App;
